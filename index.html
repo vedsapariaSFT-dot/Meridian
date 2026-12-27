@@ -290,23 +290,19 @@ const AS_OF='December 25, 2026';
 <div class="org"><h3>The Planetary Society</h3><p>Space science and exploration</p><a data-goatcounter-click="donate-planetary-society" class="btn" href="https://www.planetary.org/donate" target="_blank" rel="noopener noreferrer">Donate to The Planetary Society</a></div><div class="org"><h3>SETI Institute</h3><p>Search for life beyond Earth</p><a data-goatcounter-click="donate-seti" class="btn" href="https://www.seti.org/news/2026-annual-report/" target="_blank" rel="noopener noreferrer">SETI report and Donate Now</a></div><div class="org"><h3>National Space Society</h3><p>Space education and outreach</p><a data-goatcounter-click="donate-national-space-society" class="btn" href="https://nss.org/donate/" target="_blank" rel="noopener noreferrer">Donate to NSS</a></div>
 <p class="note">Each button opens the organization’s own website. If you are under 18, ask a parent or guardian before donating.</p></div></div>
 <div id="subscribe" role="dialog" aria-modal="true" aria-labelledby="sub-h">
-<form action="https://formsubmit.co/vedsaparia@ccana.com" method="POST" target="_blank">
+<form>
 <a class="back" href="#join">Back to MERIDIAN</a>
 <h2 id="sub-h">Subscribe to MERIDIAN</h2>
-<input type="hidden" name="_subject" value="New MERIDIAN subscriber">
-<input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden>
-<label for="se">Your email</label><input id="se" type="email" name="email" required autocomplete="email">
-<label for="sc">Comments (optional)</label><textarea id="sc" name="comments" rows="4" maxlength="1000"></textarea>
-<p class="note">MERIDIAN research updates will be sent to the email address you enter. Your email and comments are delivered to the publisher through FormSubmit, an outside form service, and are used only for these updates and replies. To unsubscribe or have your details deleted, reply “unsubscribe” to any email. If you are under 18, ask a parent or guardian before signing up.</p>
-<label class="agree"><input type="checkbox" name="consent" value="Agreed to receive emails" required> I agree to receive emails from MERIDIAN.</label>
-<button class="btn" type="submit">Subscribe</button>
-<p id="sub-msg" role="status"></p>
+<p style="margin-top:1rem">Press the button to open your email app with the message ready, then press <strong>Send</strong>.</p>
+<p style="margin:1.2rem 0"><a data-goatcounter-click="subscribe-open-email-app" class="btn" href="mailto:vedsaparia@ccana.com?subject=Subscribe%20to%20MERIDIAN&body=Please%20add%20me%20to%20MERIDIAN%20research%20updates.">Open my email app</a></p>
+<p style="margin-bottom:1rem">Nothing opened? Email <strong>vedsaparia@ccana.com</strong> with the subject “Subscribe to MERIDIAN”.</p>
+<p class="note">Your email address is used only for MERIDIAN updates and replies. To unsubscribe or have your details deleted, reply “unsubscribe” to any email. If you are under 18, ask a parent or guardian before signing up.</p>
 </form></div>
 <script>
-(()=>{const box=document.getElementById('subscribe'),form=box.querySelector('form');
-const show=()=>{const on=location.hash=='#subscribe'||location.hash=='#donate'||location.hash=='#learn'||location.hash=='#report';document.documentElement.style.overflow=on?'hidden':'';if(location.hash=='#subscribe')setTimeout(()=>document.getElementById('se').focus(),50)};
+(()=>{
+const show=()=>{const on=location.hash=='#subscribe'||location.hash=='#donate'||location.hash=='#learn'||location.hash=='#report';document.documentElement.style.overflow=on?'hidden':'';};
 addEventListener('hashchange',show);show();
-form.addEventListener('submit',e=>{const m=document.getElementById('sub-msg');if(location.protocol=='file:'){e.preventDefault();m.textContent='Signups only work once this site is online. Nothing was sent.'}else{const q=encodeURIComponent('Please add me to MERIDIAN updates.\nMy email: '+document.getElementById('se').value+'\nComments: '+document.getElementById('sc').value);m.innerHTML='Check for a new confirmation tab. If none opened, your signup was not sent. <a href="mailto:vedsaparia@ccana.com?subject=Subscribe%20to%20MERIDIAN&body='+q+'">Send it by email instead</a>.'}})})();
+})();
 </script>
 <footer><div class="w">MERIDIAN Research. Published by Ved Saparia. 3D scenes are computer-generated illustrations, not photographs.</div></footer>
 <script>
